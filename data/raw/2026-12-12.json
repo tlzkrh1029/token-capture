@@ -1,0 +1,1883 @@
+{
+ "date": "2026-12-12",
+ "fetched_at": "2026-12-12T22:17:29Z",
+ "universe_updated": "2026-12-05",
+ "count": 46,
+ "hr": {
+  "HYPE": {
+   "total24h": 2110892,
+   "total48hto24h": 2354722,
+   "total7d": 21611577,
+   "total30d": 98969368,
+   "total1y": 722444495,
+   "annualized1y": 722444495,
+   "totalAllTime": 1539679106,
+   "slug": "hyperliquid",
+   "name": "Hyperliquid",
+   "gecko_id": "hyperliquid",
+   "address": "hyperliquid:0x0d01dc56dcaaca66ad901c959b4011ec",
+   "chains": [
+    "Hyperliquid L1"
+   ]
+  },
+  "CC": null,
+  "TRX": {
+   "total24h": 630233,
+   "total48hto24h": 678926,
+   "total7d": 4351025,
+   "total30d": 20793317,
+   "total1y": 324114299,
+   "annualized1y": 324114299,
+   "totalAllTime": 1858297818,
+   "slug": "tron",
+   "name": "Tron",
+   "gecko_id": "tron",
+   "address": null,
+   "chains": [
+    "Tron"
+   ]
+  },
+  "PUMP": {
+   "total24h": 449483,
+   "total48hto24h": 474333,
+   "total7d": 3029314,
+   "total30d": 15027160,
+   "total1y": 275797205,
+   "annualized1y": 275797205,
+   "totalAllTime": 483132618.05,
+   "slug": "pump",
+   "name": "Pump",
+   "gecko_id": "pump-fun",
+   "address": "solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "chains": [
+    "Solana",
+    "Ethereum",
+    "BSC",
+    "Base",
+    "Hyperliquid L1"
+   ]
+  },
+  "UNI": {
+   "total24h": 134771,
+   "total48hto24h": 154310,
+   "total7d": 2009956,
+   "total30d": 7474540,
+   "total1y": 71076271,
+   "annualized1y": 74548387.6867816,
+   "totalAllTime": 71076271,
+   "slug": "uniswap",
+   "name": "Uniswap",
+   "gecko_id": "uniswap",
+   "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+   "chains": [
+    "Ethereum",
+    "Arbitrum",
+    "OP Mainnet",
+    "Polygon",
+    "Celo",
+    "BSC",
+    "ZKsync Era",
+    "Sei",
+    "Taiko",
+    "Scroll",
+    "Rootstock",
+    "Filecoin",
+    "Boba",
+    "Moonbeam",
+    "Manta",
+    "Mantle",
+    "Linea",
+    "Avalanche",
+    "Base",
+    "Zora",
+    "Gnosis",
+    "Blast",
+    "Polygon zkEVM",
+    "BOB",
+    "Lisk",
+    "Corn",
+    "Unichain",
+    "World Chain",
+    "Ink",
+    "Soneium",
+    "Hemi",
+    "Saga",
+    "LightLink",
+    "GOAT",
+    "XDC",
+    "Lens",
+    "Telos",
+    "Nibiru",
+    "Plasma",
+    "Monad",
+    "Etherlink",
+    "Sonic",
+    "X Layer",
+    "Tempo",
+    "Robinhood Chain",
+    "0G",
+    "MegaETH",
+    "Arc",
+    "Redbelly",
+    "Elysium"
+   ]
+  },
+  "AERO": {
+   "total24h": 216565.4,
+   "total48hto24h": 239513.61,
+   "total7d": 1739666.75,
+   "total30d": 8660823.15,
+   "total1y": 85087843.54999998,
+   "annualized1y": 85087843.54999998,
+   "totalAllTime": 549370897.7199999,
+   "slug": "aerodrome",
+   "name": "Aero",
+   "gecko_id": "aero",
+   "address": "base:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+   "chains": [
+    "OP Mainnet",
+    "Base",
+    "Lisk",
+    "Mode",
+    "Fraxtal",
+    "BOB",
+    "Unichain",
+    "Soneium",
+    "Ink",
+    "Swellchain",
+    "Celo",
+    "Arc",
+    "Arbitrum",
+    "Ethereum",
+    "Robinhood Chain",
+    "Elysium"
+   ]
+  },
+  "PONS": {
+   "total24h": 5202,
+   "total48hto24h": 4768,
+   "total7d": 66279,
+   "total30d": 369341,
+   "total1y": 24374352,
+   "annualized1y": 58918135.62913908,
+   "totalAllTime": 24374352,
+   "slug": "pons",
+   "name": "Pons",
+   "gecko_id": "pons",
+   "address": "robinhood:0x39dbed3a2bd333467115de45665cc57f813c4571",
+   "chains": [
+    "Robinhood Chain"
+   ]
+  },
+  "STONK": {
+   "total24h": 19299,
+   "total48hto24h": 23478,
+   "total7d": 148648,
+   "total30d": 701148,
+   "total1y": 23074494,
+   "annualized1y": 64291529.08396946,
+   "totalAllTime": 23074494,
+   "slug": "stonkfun",
+   "name": "StonkFun",
+   "gecko_id": "stonk-3",
+   "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "chains": [
+    "Solana"
+   ]
+  },
+  "CAKE": {
+   "total24h": 77570.45999999999,
+   "total48hto24h": 73450.4,
+   "total7d": 479636.33999999997,
+   "total30d": 2013257.74,
+   "total1y": 34566459.24999998,
+   "annualized1y": 34566459.24999998,
+   "totalAllTime": 315344105.29000026,
+   "slug": "pancakeswap",
+   "name": "PancakeSwap",
+   "gecko_id": "pancakeswap-token",
+   "address": "bsc:0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+   "chains": [
+    "BSC",
+    "Ethereum",
+    "Polygon zkEVM",
+    "ZKsync Era",
+    "Arbitrum",
+    "Linea",
+    "Base",
+    "opBNB",
+    "Aptos",
+    "Solana",
+    "Monad",
+    "Robinhood Chain",
+    "Arc"
+   ]
+  },
+  "ASTER": {
+   "total24h": 159269,
+   "total48hto24h": 172013,
+   "total7d": 974606,
+   "total30d": 3396188,
+   "total1y": 33439343,
+   "annualized1y": 37439755.19938651,
+   "totalAllTime": 33439343,
+   "slug": "aster",
+   "name": "Aster",
+   "gecko_id": "aster-2",
+   "address": "bsc:0x000ae314e2a2172a039b26378814c252734f556a",
+   "chains": [
+    "Off Chain",
+    "BSC",
+    "Aster"
+   ]
+  },
+  "SKY": {
+   "total24h": 241019,
+   "total48hto24h": 237710,
+   "total7d": 1690620,
+   "total30d": 11711798,
+   "total1y": 57743916,
+   "annualized1y": 57743916,
+   "totalAllTime": 187615004,
+   "slug": "sky",
+   "name": "Sky",
+   "gecko_id": "sky",
+   "address": "0x56072c95faa701256059aa122697b133aded9279",
+   "chains": [
+    "Ethereum"
+   ]
+  },
+  "JUP": {
+   "total24h": 0,
+   "total48hto24h": 0,
+   "total7d": 474234,
+   "total30d": 4162833,
+   "total1y": 36535009.54000001,
+   "annualized1y": 36535009.54000001,
+   "totalAllTime": 106414254.19000001,
+   "slug": "jupiter",
+   "name": "Jupiter",
+   "gecko_id": "jupiter-exchange-solana",
+   "address": "solana:JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "chains": [
+    "Solana"
+   ]
+  },
+  "LIT": {
+   "total24h": 79890,
+   "total48hto24h": 113226,
+   "total7d": 2874871,
+   "total30d": 6348934,
+   "total1y": 40822724,
+   "annualized1y": 43695877.59530792,
+   "totalAllTime": 40822724,
+   "slug": "lighter",
+   "name": "Lighter",
+   "gecko_id": "lighter",
+   "address": "ethereum:0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+   "chains": [
+    "zkLighter",
+    "Robinhood Chain"
+   ]
+  },
+  "ETH": {
+   "total24h": 21760,
+   "total48hto24h": 60630,
+   "total7d": 4860544,
+   "total30d": 10979039,
+   "total1y": 54776338,
+   "annualized1y": 54776338,
+   "totalAllTime": 13150450388,
+   "slug": "ethereum",
+   "name": "Ethereum",
+   "gecko_id": "ethereum",
+   "address": null,
+   "chains": [
+    "Ethereum"
+   ]
+  },
+  "RAY": {
+   "total24h": 22149,
+   "total48hto24h": 24068,
+   "total7d": 188934,
+   "total30d": 922777,
+   "total1y": 16648806,
+   "annualized1y": 16648806,
+   "totalAllTime": 68535531,
+   "slug": "raydium",
+   "name": "Raydium",
+   "gecko_id": "raydium",
+   "address": "solana:4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "chains": [
+    "Solana"
+   ]
+  },
+  "ORE": {
+   "total24h": 102265,
+   "total48hto24h": 73610,
+   "total7d": 555456,
+   "total30d": 2522825,
+   "total1y": 35391785,
+   "annualized1y": 35391785,
+   "totalAllTime": 48398912,
+   "slug": "ore-protocol",
+   "name": "ORE Protocol",
+   "gecko_id": "ore",
+   "address": "solana:oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+   "chains": [
+    "Solana"
+   ]
+  },
+  "SOL": {
+   "total24h": 24135,
+   "total48hto24h": 23422,
+   "total7d": 168255,
+   "total30d": 835536,
+   "total1y": 23499607,
+   "annualized1y": 23499607,
+   "totalAllTime": 594990674,
+   "slug": "solana",
+   "name": "Solana",
+   "gecko_id": "solana",
+   "address": null,
+   "chains": [
+    "Solana"
+   ]
+  },
+  "BNB": {
+   "total24h": 33779,
+   "total48hto24h": 25411,
+   "total7d": 212100,
+   "total30d": 1074541,
+   "total1y": 15677654,
+   "annualized1y": 15677654,
+   "totalAllTime": 30422061,
+   "slug": "bsc",
+   "name": "BSC",
+   "gecko_id": "binancecoin",
+   "address": null,
+   "chains": [
+    "BSC"
+   ]
+  },
+  "BONK": {
+   "total24h": 19485.19,
+   "total48hto24h": 16844.48,
+   "total7d": 130674.34000000001,
+   "total30d": 729308.9199999997,
+   "total1y": 14331817.359999998,
+   "annualized1y": 14331817.359999998,
+   "totalAllTime": 45645030.679999955,
+   "slug": "bonk.fun",
+   "name": "BONK.fun",
+   "gecko_id": "bonk",
+   "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "chains": [
+    "Solana"
+   ]
+  },
+  "SPK": {
+   "total24h": 0,
+   "total48hto24h": 0,
+   "total7d": 0,
+   "total30d": 308290,
+   "total1y": 4522459,
+   "annualized1y": 5832853.480565371,
+   "totalAllTime": 4522459,
+   "slug": "spark",
+   "name": "Spark",
+   "gecko_id": "spark-2",
+   "address": "0xc20059e0317de91738d13af027dfc4a50781b066",
+   "chains": [
+    "Gnosis",
+    "Ethereum"
+   ]
+  },
+  "NEAR": {
+   "total24h": 41923,
+   "total48hto24h": 55889,
+   "total7d": 656425,
+   "total30d": 2128954,
+   "total1y": 10185267.05,
+   "annualized1y": 12731583.8125,
+   "totalAllTime": 10185267.05,
+   "slug": "near-intents",
+   "name": "NEAR Intents",
+   "gecko_id": null,
+   "address": null,
+   "chains": [
+    "Near"
+   ]
+  },
+  "CRV": {
+   "total24h": 10309,
+   "total48hto24h": 14152,
+   "total7d": 415563,
+   "total30d": 1479916,
+   "total1y": 22807011,
+   "annualized1y": 22807011,
+   "totalAllTime": 317747878,
+   "slug": "curve-finance",
+   "name": "Curve Finance",
+   "gecko_id": "curve-dao-token",
+   "address": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+   "chains": [
+    "Ethereum",
+    "Polygon",
+    "OP Mainnet",
+    "Gnosis",
+    "Fantom",
+    "Arbitrum",
+    "Avalanche",
+    "Base",
+    "Celo",
+    "Mantle",
+    "BSC",
+    "Fraxtal",
+    "Sonic",
+    "Ink",
+    "Hyperliquid L1",
+    "Plasma",
+    "Unichain",
+    "Monad",
+    "Stable",
+    "Robinhood Chain",
+    "Etherlink",
+    "Stellar"
+   ]
+  },
+  "CVX": {
+   "total24h": 3830,
+   "total48hto24h": 1541,
+   "total7d": 124023,
+   "total30d": 349459,
+   "total1y": 9936156,
+   "annualized1y": 9936156,
+   "totalAllTime": 176622892,
+   "slug": "convex-finance",
+   "name": "Convex Finance",
+   "gecko_id": "convex-finance",
+   "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+   "chains": [
+    "Ethereum"
+   ]
+  },
+  "PENDLE": {
+   "total24h": 5378,
+   "total48hto24h": 13453,
+   "total7d": 57667,
+   "total30d": 294691,
+   "total1y": 7913956,
+   "annualized1y": 7913956,
+   "totalAllTime": 57075856,
+   "slug": "pendle",
+   "name": "Pendle",
+   "gecko_id": "pendle",
+   "address": "0x808507121b80c02388fad14726482e061b8da827",
+   "chains": [
+    "Arbitrum",
+    "Ethereum",
+    "BSC",
+    "OP Mainnet",
+    "Mantle",
+    "Base",
+    "Berachain",
+    "Sonic",
+    "Hyperliquid L1",
+    "Plasma",
+    "Monad",
+    "X Layer",
+    "Robinhood Chain"
+   ]
+  },
+  "VELO": {
+   "total24h": 216565.4,
+   "total48hto24h": 239513.61,
+   "total7d": 1739666.75,
+   "total30d": 8660823.15,
+   "total1y": 85087843.54999998,
+   "annualized1y": 85087843.54999998,
+   "totalAllTime": 549370897.7199999,
+   "slug": "velodrome",
+   "name": "Aero",
+   "gecko_id": "aero",
+   "address": "base:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+   "chains": [
+    "OP Mainnet",
+    "Base",
+    "Lisk",
+    "Mode",
+    "Fraxtal",
+    "BOB",
+    "Unichain",
+    "Soneium",
+    "Ink",
+    "Swellchain",
+    "Celo",
+    "Arc",
+    "Arbitrum",
+    "Ethereum",
+    "Robinhood Chain",
+    "Elysium"
+   ]
+  },
+  "ORCA": {
+   "total24h": 1291,
+   "total48hto24h": 1672,
+   "total7d": 14366,
+   "total30d": 60740,
+   "total1y": 2583906,
+   "annualized1y": 2598142.396694215,
+   "totalAllTime": 6347023,
+   "slug": "orca",
+   "name": "Orca",
+   "gecko_id": "orca",
+   "address": "solana:orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+   "chains": [
+    "Solana",
+    "Eclipse"
+   ]
+  },
+  "RAIL": {
+   "total24h": 0,
+   "total48hto24h": 0,
+   "total7d": 0,
+   "total30d": 145582,
+   "total1y": 1758556.01,
+   "annualized1y": 1758556.01,
+   "totalAllTime": 3306080.01,
+   "slug": "railgun",
+   "name": "Railgun",
+   "gecko_id": "railgun",
+   "address": "0xe76c6c83af64e4c60245d8c7de953df673a7a33d",
+   "chains": [
+    "Ethereum",
+    "Arbitrum",
+    "Polygon",
+    "BSC"
+   ]
+  },
+  "INJ": {
+   "total24h": 6473,
+   "total48hto24h": 6690,
+   "total7d": 47479,
+   "total30d": 236759,
+   "total1y": 3376226,
+   "annualized1y": 3376226,
+   "totalAllTime": 39813454,
+   "slug": "injective",
+   "name": "Injective",
+   "gecko_id": "injective-protocol",
+   "address": null,
+   "chains": [
+    "Injective"
+   ]
+  },
+  "XVS": {
+   "total24h": 891,
+   "total48hto24h": 930,
+   "total7d": 38305,
+   "total30d": 250334,
+   "total1y": 1369107,
+   "annualized1y": 1369107,
+   "totalAllTime": 29461638,
+   "slug": "venus",
+   "name": "Venus",
+   "gecko_id": "venus",
+   "address": "bsc:0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63",
+   "chains": [
+    "BSC",
+    "Ethereum",
+    "opBNB",
+    "Arbitrum",
+    "ZKsync Era",
+    "Base",
+    "OP Mainnet",
+    "Unichain"
+   ]
+  },
+  "SYRUP": {
+   "total24h": 213,
+   "total48hto24h": 44,
+   "total7d": 50147,
+   "total30d": 291298,
+   "total1y": 2950678,
+   "annualized1y": 2950678,
+   "totalAllTime": 5679769.25,
+   "slug": "maple-finance",
+   "name": "Maple Finance",
+   "gecko_id": "syrup",
+   "address": "0x643c4e15d7d62ad0abec4a9bd4b001aa3ef52d66",
+   "chains": [
+    "Ethereum",
+    "Off Chain"
+   ]
+  },
+  "MPLX": {
+   "total24h": 1059,
+   "total48hto24h": 1088,
+   "total7d": 7642,
+   "total30d": 42220,
+   "total1y": 1504411,
+   "annualized1y": 1504411,
+   "totalAllTime": 24926929,
+   "slug": "metaplex",
+   "name": "Metaplex",
+   "gecko_id": "metaplex",
+   "address": "solana:METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+   "chains": [
+    "Solana"
+   ]
+  },
+  "VVS": {
+   "total24h": 788,
+   "total48hto24h": 741,
+   "total7d": 6571,
+   "total30d": 35716,
+   "total1y": 331693,
+   "annualized1y": 331693,
+   "totalAllTime": 4864552,
+   "slug": "vvs-finance",
+   "name": "VVS Finance",
+   "gecko_id": "vvs-finance",
+   "address": "cronos:0x2D03bECE6747ADC00E1a131BBA1469C15fD11e03",
+   "chains": [
+    "Cronos"
+   ]
+  },
+  "DEEP": {
+   "total24h": 77,
+   "total48hto24h": 220,
+   "total7d": 2383,
+   "total30d": 8438,
+   "total1y": 139103,
+   "annualized1y": 257728.90862944163,
+   "totalAllTime": 139103,
+   "slug": "deepbook",
+   "name": "DeepBook",
+   "gecko_id": "deep",
+   "address": "sui:0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+   "chains": [
+    "Sui"
+   ]
+  },
+  "DODO": {
+   "total24h": 0,
+   "total48hto24h": 0,
+   "total7d": 0,
+   "total30d": 0,
+   "total1y": 0,
+   "annualized1y": null,
+   "totalAllTime": 0,
+   "slug": "dodo",
+   "name": "DODO",
+   "gecko_id": "dodo",
+   "address": "0x43Dfc4159D86F3A37A5A4B3D4580b888ad7d4DDd",
+   "chains": [
+    "BSC",
+    "Ethereum",
+    "Aurora",
+    "Polygon",
+    "Arbitrum",
+    "Boba",
+    "Avalanche",
+    "OP Mainnet",
+    "Base",
+    "Linea",
+    "Scroll"
+   ]
+  },
+  "YB": {
+   "total24h": 0,
+   "total48hto24h": 1277,
+   "total7d": 149850,
+   "total30d": 310086,
+   "total1y": 2933789,
+   "annualized1y": 2933789,
+   "totalAllTime": 4619061,
+   "slug": "yield-basis",
+   "name": "Yield Basis",
+   "gecko_id": "yield-basis",
+   "address": "0x01791f726b4103694969820be083196cc7c045ff",
+   "chains": [
+    "Ethereum"
+   ]
+  },
+  "JTO": {
+   "total24h": 37,
+   "total48hto24h": 118,
+   "total7d": 1459,
+   "total30d": 7778,
+   "total1y": 336494.67,
+   "annualized1y": 663894.8894594595,
+   "totalAllTime": 336494.67,
+   "slug": "jito",
+   "name": "Jito",
+   "gecko_id": "jito-governance-token",
+   "address": "solana:jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "chains": [
+    "Solana"
+   ]
+  },
+  "ETHFI": {
+   "total24h": 0,
+   "total48hto24h": 0,
+   "total7d": 0,
+   "total30d": 0,
+   "total1y": 4589053,
+   "annualized1y": 4589053,
+   "totalAllTime": 16591119,
+   "slug": "ether.fi",
+   "name": "ether.fi",
+   "gecko_id": "ether-fi",
+   "address": "0xfe0c30065b384f05761f15d0cc899d4f9f9cc0eb",
+   "chains": [
+    "Ethereum",
+    "Scroll",
+    "OP Mainnet"
+   ]
+  },
+  "AAVE": {
+   "total24h": 0,
+   "total48hto24h": 0,
+   "total7d": 0,
+   "total30d": 0,
+   "total1y": 14364301,
+   "annualized1y": 14364301,
+   "totalAllTime": 46418335,
+   "slug": "aave",
+   "name": "Aave",
+   "gecko_id": "aave",
+   "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+   "chains": [
+    "Ethereum",
+    "Polygon",
+    "Avalanche",
+    "Fantom",
+    "Arbitrum",
+    "OP Mainnet",
+    "Metis",
+    "Base",
+    "Gnosis",
+    "BSC",
+    "Scroll",
+    "ZKsync Era",
+    "Linea",
+    "Celo",
+    "Sonic",
+    "Soneium",
+    "Plasma",
+    "Mantle",
+    "MegaETH",
+    "X Layer",
+    "Monad",
+    "Arc"
+   ]
+  },
+  "GEOD": {
+   "total24h": 20881,
+   "total48hto24h": 21682,
+   "total7d": 143039,
+   "total30d": 716946,
+   "total1y": 8131939,
+   "annualized1y": 8131939,
+   "totalAllTime": 12554358,
+   "slug": "geodnet",
+   "name": "Geodnet",
+   "gecko_id": "geodnet",
+   "address": "polygon:0xac0f66379a6d7801d7726d5a943356a172549adb",
+   "chains": [
+    "Polygon",
+    "Solana"
+   ]
+  },
+  "USUAL": {
+   "total24h": 189,
+   "total48hto24h": 6911,
+   "total7d": 221432,
+   "total30d": 380043.4,
+   "total1y": 1333706.4499999997,
+   "annualized1y": 1333706.4499999997,
+   "totalAllTime": 14093831.72,
+   "slug": "usual",
+   "name": "Usual",
+   "gecko_id": "usual",
+   "address": "0xC4441c2BE5d8fA8126822B9929CA0b81Ea0DE38E",
+   "chains": [
+    "Ethereum"
+   ]
+  },
+  "DBR": {
+   "total24h": 18201,
+   "total48hto24h": 3987,
+   "total7d": 110857,
+   "total30d": 381927,
+   "total1y": 5997941,
+   "annualized1y": 5997941,
+   "totalAllTime": 12447041,
+   "slug": "debridge",
+   "name": "deBridge",
+   "gecko_id": "debridge",
+   "address": "solana:DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+   "chains": [
+    "OP Mainnet",
+    "BSC",
+    "Ethereum",
+    "Linea",
+    "Avalanche",
+    "Polygon",
+    "Solana",
+    "Arbitrum",
+    "Base",
+    "Fantom",
+    "Neon",
+    "Gnosis",
+    "Metis",
+    "Sonic",
+    "Cronos zkEVM",
+    "Abstract",
+    "Berachain",
+    "Data Network",
+    "Hyperliquid L1",
+    "Zircuit",
+    "Flow",
+    "BOB",
+    "Mantle",
+    "Plume Mainnet",
+    "Sophon",
+    "Sei",
+    "Tron",
+    "Plasma",
+    "Injective",
+    "Monad",
+    "Cronos",
+    "Robinhood Chain"
+   ]
+  },
+  "EDGE": {
+   "total24h": 0,
+   "total48hto24h": 0,
+   "total7d": 0,
+   "total30d": 4002,
+   "total1y": 47979075,
+   "annualized1y": 68946308.56299213,
+   "totalAllTime": 47979075,
+   "slug": "edgex",
+   "name": "edgeX",
+   "gecko_id": "edgex",
+   "address": "0xb0076de78dc50581770bba1d211ddc0ad4f2a241",
+   "chains": [
+    "edgeX L1",
+    "Ethereum"
+   ]
+  },
+  "DYDX": {
+   "total24h": 10525,
+   "total48hto24h": 8326,
+   "total7d": 62571,
+   "total30d": 218280,
+   "total1y": 3220479,
+   "annualized1y": 3265207.875,
+   "totalAllTime": 64765139,
+   "slug": "dydx",
+   "name": "dYdX",
+   "gecko_id": "dydx-chain",
+   "address": "0x92d6c1e31e14520e676a687f0a93788b716beff5",
+   "chains": [
+    "Ethereum",
+    "dYdX"
+   ]
+  },
+  "LINK": {
+   "total24h": 0,
+   "total48hto24h": 1112590,
+   "total7d": 1112590,
+   "total30d": 5612653,
+   "total1y": 58611717,
+   "annualized1y": 58611717,
+   "totalAllTime": 78984146,
+   "slug": "chainlink",
+   "name": "Chainlink",
+   "gecko_id": "chainlink",
+   "address": "0x514910771af9ca656af840dff83e8264ecf986ca",
+   "chains": [
+    "BSC",
+    "OP Mainnet",
+    "Ethereum",
+    "Avalanche",
+    "Polygon",
+    "Arbitrum"
+   ]
+  },
+  "ZRO": {
+   "total24h": 0,
+   "total48hto24h": 0,
+   "total7d": 0,
+   "total30d": 133690,
+   "total1y": 2338771,
+   "annualized1y": 2338771,
+   "totalAllTime": 3524883,
+   "slug": "layerzero",
+   "name": "LayerZero",
+   "gecko_id": "layerzero",
+   "address": "ethereum:0x6985884c4392d348587b19cb9eaaf157f13271cd",
+   "chains": [
+    "Fantom",
+    "CORE",
+    "Kaia",
+    "Harmony",
+    "Aurora",
+    "Linea",
+    "Scroll",
+    "OP Mainnet",
+    "Avalanche",
+    "Polygon zkEVM",
+    "Arbitrum",
+    "Ethereum",
+    "Polygon",
+    "Base",
+    "BSC",
+    "Mantle",
+    "Celo",
+    "Blast",
+    "Fraxtal",
+    "X Layer",
+    "Bitlayer",
+    "Mode",
+    "Merlin",
+    "BOB",
+    "Taiko",
+    "zkLink Nova",
+    "Tron",
+    "Zircuit",
+    "Flare",
+    "Swellchain",
+    "Ink",
+    "Sonic",
+    "Sophon",
+    "Soneium",
+    "Abstract",
+    "Berachain",
+    "Unichain",
+    "Data Network",
+    "Hemi",
+    "Monad",
+    "Katana",
+    "Plume Mainnet",
+    "Plasma",
+    "MegaETH",
+    "Stable",
+    "Arc"
+   ]
+  },
+  "VVV": {
+   "total24h": 33596,
+   "total48hto24h": 53626,
+   "total7d": 831477,
+   "total30d": 1413789,
+   "total1y": 6060559.43,
+   "annualized1y": 6060559.43,
+   "totalAllTime": 6124961.43,
+   "slug": "venice",
+   "name": "Venice",
+   "gecko_id": "venice-token",
+   "address": "base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "chains": [
+    "Base"
+   ]
+  }
+ },
+ "rev": {
+  "HYPE": {
+   "total24h": 2110892,
+   "total7d": 21611577,
+   "total30d": 98969368,
+   "total1y": 722444495
+  },
+  "PUMP": {
+   "total24h": 1121883,
+   "total7d": 7332028.09,
+   "total30d": 35244239.7,
+   "total1y": 484262035.97999984
+  },
+  "UNI": {
+   "total24h": 134771,
+   "total7d": 2009956,
+   "total30d": 7474540,
+   "total1y": 71076271
+  },
+  "AERO": {
+   "total24h": 219200.84,
+   "total7d": 1786761.9500000002,
+   "total30d": 8823764.16,
+   "total1y": 85519607.24999999
+  },
+  "CAKE": {
+   "total24h": 115836.32,
+   "total7d": 746423.9199999999,
+   "total30d": 3187697.4899999998,
+   "total1y": 52604092.10000002
+  },
+  "SKY": {
+   "total24h": 516555,
+   "total7d": 3601718,
+   "total30d": 14914356,
+   "total1y": 182621730
+  },
+  "JUP": {
+   "total24h": 83809,
+   "total7d": 1489249.73,
+   "total30d": 7699362.95,
+   "total1y": 87071690.06999998
+  },
+  "RAY": {
+   "total24h": 34459,
+   "total7d": 274352,
+   "total30d": 1383743,
+   "total1y": 27903309
+  },
+  "STONK": {
+   "total24h": 34522,
+   "total7d": 275723,
+   "total30d": 1359851,
+   "total1y": 38841014
+  },
+  "CC": null,
+  "LIT": {
+   "total24h": 99132,
+   "total7d": 1161472,
+   "total30d": 5299664,
+   "total1y": 46426998
+  },
+  "TRX": {
+   "total24h": 630233,
+   "total7d": 4351025,
+   "total30d": 20793317,
+   "total1y": 324114299
+  },
+  "PONS": {
+   "total24h": 15619,
+   "total7d": 79147,
+   "total30d": 457888,
+   "total1y": 37341814
+  },
+  "ASTER": null,
+  "NEAR": {
+   "total24h": 41923,
+   "total7d": 656425,
+   "total30d": 2128954,
+   "total1y": 11010786.05
+  },
+  "ETH": {
+   "total24h": 21760,
+   "total7d": 4860544,
+   "total30d": 10979039,
+   "total1y": 54776338
+  },
+  "PENDLE": {
+   "total24h": 7689,
+   "total7d": 97329,
+   "total30d": 450736,
+   "total1y": 10775883
+  },
+  "CRV": {
+   "total24h": 11684.01,
+   "total7d": 438088.89,
+   "total30d": 1568919.51,
+   "total1y": 23483057.52000001
+  },
+  "ORE": {
+   "total24h": 103298,
+   "total7d": 561067,
+   "total30d": 2548303,
+   "total1y": 35749278
+  },
+  "RAIL": {
+   "total24h": 8879,
+   "total7d": 174988,
+   "total30d": 515273,
+   "total1y": 4281639
+  },
+  "SOL": {
+   "total24h": 24135,
+   "total7d": 168255,
+   "total30d": 835536,
+   "total1y": 23499607
+  },
+  "BNB": {
+   "total24h": 33779,
+   "total7d": 212100,
+   "total30d": 1074541,
+   "total1y": 15677654
+  },
+  "BONK": {
+   "total24h": 22492.19,
+   "total7d": 141901.34,
+   "total30d": 782390.6299999998,
+   "total1y": 17996612.99999999
+  },
+  "SYRUP": {
+   "total24h": 1066,
+   "total7d": 250736,
+   "total30d": 1456490,
+   "total1y": 14721369.01
+  },
+  "XVS": {
+   "total24h": 2228.34,
+   "total7d": 175999.84000000003,
+   "total30d": 1155756.9799999997,
+   "total1y": 4236259.929999997
+  },
+  "DEEP": {
+   "total24h": 321,
+   "total7d": 3555,
+   "total30d": 25071,
+   "total1y": 203389.75
+  },
+  "SPK": {
+   "total24h": -26943,
+   "total7d": 83483,
+   "total30d": 1083327,
+   "total1y": 6490651
+  },
+  "CVX": {
+   "total24h": 4358,
+   "total7d": 133212,
+   "total30d": 377774,
+   "total1y": 10457909
+  },
+  "JTO": {
+   "total24h": 11529,
+   "total7d": 61065,
+   "total30d": 309862,
+   "total1y": 6484947
+  },
+  "ORCA": {
+   "total24h": 13986,
+   "total7d": 155624,
+   "total30d": 658027,
+   "total1y": 7466265
+  },
+  "VELO": {
+   "total24h": 219200.84,
+   "total7d": 1786761.9500000002,
+   "total30d": 8823764.16,
+   "total1y": 85519607.24999999
+  },
+  "DODO": {
+   "total24h": 54.43,
+   "total7d": 653.0999999999999,
+   "total30d": 19955.569999999992,
+   "total1y": 734864.57
+  },
+  "ETHFI": {
+   "total24h": 108132,
+   "total7d": 703989,
+   "total30d": 3295150,
+   "total1y": 43075761
+  },
+  "AAVE": {
+   "total24h": 138574,
+   "total7d": 8069012,
+   "total30d": 19081743,
+   "total1y": 96947187.43
+  },
+  "GEOD": {
+   "total24h": 26102,
+   "total7d": 178799,
+   "total30d": 896185,
+   "total1y": 10164936
+  },
+  "EDGE": {
+   "total24h": 28521,
+   "total7d": 640683,
+   "total30d": 2191316,
+   "total1y": 100959386
+  },
+  "INJ": {
+   "total24h": 6473,
+   "total7d": 47479,
+   "total30d": 236759,
+   "total1y": 3376226
+  },
+  "ZRO": {
+   "total24h": 0,
+   "total7d": 0,
+   "total30d": 133690,
+   "total1y": 2338771
+  },
+  "LINK": {
+   "total24h": 0,
+   "total7d": 1112590,
+   "total30d": 5612653,
+   "total1y": 58611717
+  },
+  "MPLX": {
+   "total24h": 2119,
+   "total7d": 15285,
+   "total30d": 84440,
+   "total1y": 3008837
+  },
+  "VVS": {
+   "total24h": 1105,
+   "total7d": 9270.52,
+   "total30d": 49430.94,
+   "total1y": 477281.94
+  },
+  "USUAL": {
+   "total24h": 5211,
+   "total7d": 252559,
+   "total30d": 520517,
+   "total1y": 8038158
+  },
+  "YB": {
+   "total24h": 0,
+   "total7d": 176293,
+   "total30d": 364804,
+   "total1y": 3022545
+  },
+  "DBR": {
+   "total24h": 8222,
+   "total7d": 104059,
+   "total30d": 465407,
+   "total1y": 6373723
+  },
+  "DYDX": {
+   "total24h": 10525,
+   "total7d": 62571,
+   "total30d": 218280,
+   "total1y": 3220479
+  },
+  "VVV": {
+   "total24h": 33596,
+   "total7d": 831477,
+   "total30d": 1413789,
+   "total1y": 6060559.43
+  }
+ },
+ "fees": {
+  "PUMP": {
+   "total24h": 2716812,
+   "total7d": 16740193.09,
+   "total30d": 84540379.70000003,
+   "total1y": 1238405680.9799995
+  },
+  "AERO": {
+   "total24h": 286668.19,
+   "total7d": 2464343.8099999996,
+   "total30d": 11229009.84,
+   "total1y": 119701175.99000002
+  },
+  "HYPE": {
+   "total24h": 2824328,
+   "total7d": 28720244,
+   "total30d": 129700267,
+   "total1y": 914069945.6899999
+  },
+  "UNI": {
+   "total24h": 1176749,
+   "total7d": 14236695,
+   "total30d": 57178671.12,
+   "total1y": 906066462.6699998
+  },
+  "CAKE": {
+   "total24h": 354661.62,
+   "total7d": 2288240.88,
+   "total30d": 9680615.73,
+   "total1y": 156084431.58
+  },
+  "SKY": {
+   "total24h": 887076,
+   "total7d": 6026450,
+   "total30d": 27167856,
+   "total1y": 375401722
+  },
+  "ASTER": {
+   "total24h": 160010,
+   "total7d": 1516077,
+   "total30d": 5927218,
+   "total1y": 118743659
+  },
+  "JUP": {
+   "total24h": 297821,
+   "total7d": 3783837.15,
+   "total30d": 23914733.639999997,
+   "total1y": 260157669.1100001
+  },
+  "RAY": {
+   "total24h": 217081,
+   "total7d": 1778867,
+   "total30d": 8791905,
+   "total1y": 161185069
+  },
+  "ETH": {
+   "total24h": 130650,
+   "total7d": 6331711,
+   "total30d": 16949141,
+   "total1y": 175953281
+  },
+  "STONK": {
+   "total24h": 40262,
+   "total7d": 306860,
+   "total30d": 1519603,
+   "total1y": 44484378
+  },
+  "TRX": {
+   "total24h": 630233,
+   "total7d": 4351025,
+   "total30d": 20793317,
+   "total1y": 324114299
+  },
+  "CC": null,
+  "NEAR": {
+   "total24h": 243325,
+   "total7d": 3834601,
+   "total30d": 11988594,
+   "total1y": 58855904
+  },
+  "CRV": {
+   "total24h": 63014.02,
+   "total7d": 1584423.81,
+   "total30d": 6429123.61,
+   "total1y": 56220283.60000002
+  },
+  "ORE": {
+   "total24h": 103298,
+   "total7d": 561067,
+   "total30d": 2548303,
+   "total1y": 35749278
+  },
+  "LIT": {
+   "total24h": 138456,
+   "total7d": 1779813,
+   "total30d": 10265457,
+   "total1y": 77980055
+  },
+  "PENDLE": {
+   "total24h": 7823,
+   "total7d": 98487,
+   "total30d": 456024,
+   "total1y": 10914401
+  },
+  "SOL": {
+   "total24h": 314114,
+   "total7d": 2228633,
+   "total30d": 11209680,
+   "total1y": 223641115
+  },
+  "RAIL": {
+   "total24h": 8879,
+   "total7d": 174988,
+   "total30d": 515273,
+   "total1y": 4281639
+  },
+  "SPK": {
+   "total24h": 412058,
+   "total7d": 3242423,
+   "total30d": 16886315,
+   "total1y": 171816803
+  },
+  "BNB": {
+   "total24h": 337790,
+   "total7d": 2121006,
+   "total30d": 10745435,
+   "total1y": 156776593
+  },
+  "SYRUP": {
+   "total24h": 9576,
+   "total7d": 1791397,
+   "total30d": 9600845,
+   "total1y": 109456979.05
+  },
+  "INJ": {
+   "total24h": 6473,
+   "total7d": 47479,
+   "total30d": 236759,
+   "total1y": 3376226
+  },
+  "PONS": {
+   "total24h": 91489,
+   "total7d": 463512,
+   "total30d": 3192078,
+   "total1y": 207429596
+  },
+  "BONK": {
+   "total24h": 40716,
+   "total7d": 261243,
+   "total30d": 1444358,
+   "total1y": 30987726.119999997
+  },
+  "CVX": {
+   "total24h": 26415,
+   "total7d": 238316,
+   "total30d": 1008372,
+   "total1y": 26005636
+  },
+  "ORCA": {
+   "total24h": 107586,
+   "total7d": 1197119,
+   "total30d": 5061750,
+   "total1y": 59832375
+  },
+  "VELO": {
+   "total24h": 286668.19,
+   "total7d": 2464343.8099999996,
+   "total30d": 11229009.84,
+   "total1y": 119701175.99000002
+  },
+  "JTO": {
+   "total24h": 204091,
+   "total7d": 1281066,
+   "total30d": 6171904,
+   "total1y": 119922793
+  },
+  "ETHFI": {
+   "total24h": 326160,
+   "total7d": 2685626,
+   "total30d": 12244943,
+   "total1y": 178239767
+  },
+  "GEOD": {
+   "total24h": 26102,
+   "total7d": 178799,
+   "total30d": 896185,
+   "total1y": 10164936
+  },
+  "AAVE": {
+   "total24h": 929815,
+   "total7d": 29990449,
+   "total30d": 83615225,
+   "total1y": 615203205.26
+  },
+  "DODO": {
+   "total24h": 5010,
+   "total7d": 120825,
+   "total30d": 461812,
+   "total1y": 4036672
+  },
+  "XVS": {
+   "total24h": 20346.35,
+   "total7d": 299496.18999999994,
+   "total30d": 1902306.1,
+   "total1y": 15277531.219999997
+  },
+  "MPLX": {
+   "total24h": 2119,
+   "total7d": 15285,
+   "total30d": 84440,
+   "total1y": 3008837
+  },
+  "LINK": {
+   "total24h": 3257,
+   "total7d": 1147164,
+   "total30d": 5732560,
+   "total1y": 61847593
+  },
+  "VVS": {
+   "total24h": 3430,
+   "total7d": 28870,
+   "total30d": 153063,
+   "total1y": 1494472
+  },
+  "USUAL": {
+   "total24h": 5371,
+   "total7d": 253714,
+   "total30d": 526164,
+   "total1y": 8975192
+  },
+  "ZRO": {
+   "total24h": 10381,
+   "total7d": 101817,
+   "total30d": 382311,
+   "total1y": 2586304.65
+  },
+  "EDGE": {
+   "total24h": 38317,
+   "total7d": 878660,
+   "total30d": 3012135,
+   "total1y": 148421290
+  },
+  "DEEP": {
+   "total24h": 435,
+   "total7d": 6196,
+   "total30d": 48873,
+   "total1y": 385976
+  },
+  "DBR": {
+   "total24h": 8222,
+   "total7d": 104059,
+   "total30d": 465407,
+   "total1y": 6373723
+  },
+  "VVV": {
+   "total24h": 33596,
+   "total7d": 831477,
+   "total30d": 1413789,
+   "total1y": 6060559.43
+  },
+  "YB": {
+   "total24h": 11609,
+   "total7d": 1033034,
+   "total30d": 4643406,
+   "total1y": 46497043.86999999
+  },
+  "DYDX": {
+   "total24h": 10525,
+   "total7d": 62571,
+   "total30d": 218280,
+   "total1y": 3220479
+  }
+ },
+ "price": {
+  "HYPE": 59.709513535,
+  "CC": 0.07016095542499999,
+  "TRX": 0.27290179022499994,
+  "PUMP": 0.00236285346,
+  "UNI": 3.8113453474999996,
+  "AERO": 0.34084228325,
+  "PONS": 0.1471485983,
+  "STONK": 0.06185028236826406,
+  "CAKE": 1.384,
+  "ASTER": 0.39920629099999994,
+  "SKY": 0.041829702749999996,
+  "JUP": 0.20240178749999999,
+  "LIT": 1.9767902254080603,
+  "ETH": 1468.05,
+  "RAY": 1.10698143125,
+  "ORE": 72.50737406757767,
+  "SOL": 57.602049449999996,
+  "BNB": 451.9007218,
+  "BONK": 1.885e-06,
+  "SPK": 0.01236400055,
+  "NEAR": 2.4980378637499996,
+  "CRV": 0.1266385505,
+  "CVX": 0.9245000000000001,
+  "PENDLE": 0.9309242325,
+  "VELO": 0.015031483408617673,
+  "ORCA": 1.0190055425,
+  "RAIL": 0.9550786791636969,
+  "INJ": 4.878632715,
+  "XVS": 2.06094995425,
+  "SYRUP": 0.06913,
+  "MPLX": 0.04286458462499999,
+  "VVS": 5.394935099596571e-07,
+  "DEEP": 0.00947740123,
+  "DODO": 0.03411344695,
+  "YB": 0.06405945575,
+  "JTO": 0.15580323575,
+  "ETHFI": 0.34383315999999997,
+  "AAVE": 91.09,
+  "GEOD": 0.18848853869999999,
+  "USUAL": 0.0097977457875,
+  "DBR": 0.0133135398,
+  "EDGE": 0.17718423834378427,
+  "DYDX": 0.053972006345618585,
+  "LINK": 7.167522065,
+  "ZRO": 0.657281064,
+  "VVV": 22.35915055
+ },
+ "price_meta": {
+  "HYPE": {
+   "source": "llama:coingecko",
+   "key": "coingecko:hyperliquid",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "CC": {
+   "source": "llama:coingecko",
+   "key": "coingecko:canton-network",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "TRX": {
+   "source": "llama:coingecko",
+   "key": "coingecko:tron",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "PUMP": {
+   "source": "llama:coingecko",
+   "key": "coingecko:pump-fun",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "UNI": {
+   "source": "llama:coingecko",
+   "key": "coingecko:uniswap",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "AERO": {
+   "source": "llama:coingecko",
+   "key": "coingecko:aerodrome-finance",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "PONS": {
+   "source": "llama:coingecko",
+   "key": "coingecko:pons",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "STONK": {
+   "source": "llama:coingecko",
+   "key": "coingecko:stonk-3",
+   "timestamp": 1797112376,
+   "confidence": 0.99
+  },
+  "CAKE": {
+   "source": "llama:coingecko",
+   "key": "coingecko:pancakeswap-token",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "ASTER": {
+   "source": "llama:coingecko",
+   "key": "coingecko:aster-2",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "SKY": {
+   "source": "llama:coingecko",
+   "key": "coingecko:sky",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "JUP": {
+   "source": "llama:coingecko",
+   "key": "coingecko:jupiter-exchange-solana",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "LIT": {
+   "source": "llama:coingecko",
+   "key": "coingecko:lighter",
+   "timestamp": 1797113519,
+   "confidence": 0.99
+  },
+  "ETH": {
+   "source": "llama:coingecko",
+   "key": "coingecko:ethereum",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "RAY": {
+   "source": "llama:coingecko",
+   "key": "coingecko:raydium",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "ORE": {
+   "source": "llama:coingecko",
+   "key": "coingecko:ore",
+   "timestamp": 1797112386,
+   "confidence": 0.99
+  },
+  "SOL": {
+   "source": "llama:coingecko",
+   "key": "coingecko:solana",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "BNB": {
+   "source": "llama:coingecko",
+   "key": "coingecko:binancecoin",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "BONK": {
+   "source": "llama:coingecko",
+   "key": "coingecko:bonk",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "SPK": {
+   "source": "llama:coingecko",
+   "key": "coingecko:spark-2",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "NEAR": {
+   "source": "llama:coingecko",
+   "key": "coingecko:near",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "CRV": {
+   "source": "llama:coingecko",
+   "key": "coingecko:curve-dao-token",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "CVX": {
+   "source": "llama:coingecko",
+   "key": "coingecko:convex-finance",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "PENDLE": {
+   "source": "llama:coingecko",
+   "key": "coingecko:pendle",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "VELO": {
+   "source": "llama:coingecko",
+   "key": "coingecko:velodrome-finance",
+   "timestamp": 1797112376,
+   "confidence": 0.99
+  },
+  "ORCA": {
+   "source": "llama:coingecko",
+   "key": "coingecko:orca",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "RAIL": {
+   "source": "llama:coingecko",
+   "key": "coingecko:railgun",
+   "timestamp": 1797112386,
+   "confidence": 0.99
+  },
+  "INJ": {
+   "source": "llama:coingecko",
+   "key": "coingecko:injective-protocol",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "XVS": {
+   "source": "llama:coingecko",
+   "key": "coingecko:venus",
+   "timestamp": 1797113834,
+   "confidence": 0.98
+  },
+  "SYRUP": {
+   "source": "llama:coingecko",
+   "key": "coingecko:syrup",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "MPLX": {
+   "source": "llama:coingecko",
+   "key": "coingecko:metaplex",
+   "timestamp": 1797113836,
+   "confidence": 0.98
+  },
+  "VVS": {
+   "source": "llama:coingecko",
+   "key": "coingecko:vvs-finance",
+   "timestamp": 1797112386,
+   "confidence": 0.99
+  },
+  "DEEP": {
+   "source": "llama:coingecko",
+   "key": "coingecko:deep",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "DODO": {
+   "source": "llama:coingecko",
+   "key": "coingecko:dodo",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "YB": {
+   "source": "llama:coingecko",
+   "key": "coingecko:yield-basis",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "JTO": {
+   "source": "llama:coingecko",
+   "key": "coingecko:jito-governance-token",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "ETHFI": {
+   "source": "llama:coingecko",
+   "key": "coingecko:ether-fi",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "AAVE": {
+   "source": "llama:coingecko",
+   "key": "coingecko:aave",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "GEOD": {
+   "source": "llama:coingecko",
+   "key": "coingecko:geodnet",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "USUAL": {
+   "source": "llama:coingecko",
+   "key": "coingecko:usual",
+   "timestamp": 1797113834,
+   "confidence": 0.98
+  },
+  "DBR": {
+   "source": "llama:coingecko",
+   "key": "coingecko:debridge",
+   "timestamp": 1797113836,
+   "confidence": 0.98
+  },
+  "EDGE": {
+   "source": "llama:coingecko",
+   "key": "coingecko:edgex",
+   "timestamp": 1797112376,
+   "confidence": 0.99
+  },
+  "DYDX": {
+   "source": "llama:coingecko",
+   "key": "coingecko:dydx-chain",
+   "timestamp": 1797112376,
+   "confidence": 0.99
+  },
+  "LINK": {
+   "source": "llama:coingecko",
+   "key": "coingecko:chainlink",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "ZRO": {
+   "source": "llama:coingecko",
+   "key": "coingecko:layerzero",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  },
+  "VVV": {
+   "source": "llama:coingecko",
+   "key": "coingecko:venice-token",
+   "timestamp": 1797113836,
+   "confidence": 0.999
+  }
+ },
+ "failures": [
+  {
+   "t": "CC",
+   "kind": "hr",
+   "slug": "canton",
+   "reason": "400 Bad Request <https://api.llama.fi/summary/fees/canton?dataType=dailyHoldersRevenue&excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true>"
+  },
+  {
+   "t": "CC",
+   "kind": "rev",
+   "slug": "canton",
+   "reason": "400 Bad Request <https://api.llama.fi/summary/fees/canton?dataType=dailyRevenue&excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true>"
+  },
+  {
+   "t": "ASTER",
+   "kind": "rev",
+   "slug": "aster",
+   "reason": "400 Bad Request <https://api.llama.fi/summary/fees/aster?dataType=dailyRevenue&excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true>"
+  },
+  {
+   "t": "CC",
+   "kind": "fees",
+   "slug": "canton",
+   "reason": "400 Bad Request <https://api.llama.fi/summary/fees/canton?dataType=dailyFees&excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true>"
+  }
+ ]
+}
